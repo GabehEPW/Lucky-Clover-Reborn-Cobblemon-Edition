@@ -81,8 +81,8 @@ The addon automatically generates a configuration file for both mod loaders:
 > **Note**: Make sure `Lucky Clover Reborn` (`1.21.1-1.2.0+`) is published to Maven Local (`./gradlew publishToMavenLocal`) before building this addon.
 
 ```bash
-git clone https://github.com/GabehEPW/Cobblemon-Lucky-Clover.git
-cd Cobblemon-Lucky-Clover
+git clone https://github.com/GabehEPW/Lucky-Clover-Reborn-Cobblemon-Edition.git
+cd Lucky-Clover-Reborn-Cobblemon-Edition
 ./gradlew build
 ```
 
