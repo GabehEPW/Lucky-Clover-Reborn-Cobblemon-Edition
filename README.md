@@ -33,10 +33,11 @@ With this addon installed, using a **Lucky Clover** can also summon random wild 
 
 ---
 
-## ⚙️ Configuration Guide (NeoForge)
+## ⚙️ Configuration Guide
 
-The addon generates a configuration file at:  
-`config/lucky_clover_cobblemon-common.toml`
+The addon automatically generates a configuration file for both mod loaders:
+- **NeoForge**: `config/lucky_clover_cobblemon-common.toml`
+- **Fabric**: `config/lucky_clover_cobblemon.json`
 
 ```toml
 # Cobblemon spawn settings for Lucky Clover: Cobblemon Edition
