@@ -1,0 +1,5 @@
+{
+  "message.lucky_clover_cobblemon.pokemon_spawned": "A wild %s (Lv. %d) appeared from your Lucky Clover!",
+  "message.lucky_clover_cobblemon.shiny_spawned": "★ A wild SHINY %s (Lv. %d) appeared from your Lucky Clover!",
+  "message.lucky_clover_cobblemon.hazard_voltorb": "Watch out! An angry %s (Lv. %d) popped out of your Lucky Clover!"
+}

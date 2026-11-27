@@ -1,0 +1,17 @@
+architectury {
+    common(rootProject.enabled_platforms.split(","))
+}
+
+dependencies {
+    modImplementation "net.fabricmc:fabric-loader:${rootProject.fabric_loader_version}"
+    modImplementation "net.luckyclover:lucky_clover_reborn-common:${rootProject.lucky_clover_version}"
+    modImplementation "com.cobblemon:mod:${rootProject.cobblemon_version}"
+}
+
+processResources {
+    inputs.property "name", rootProject.mod_name
+
+    filesMatching("pack.mcmeta") {
+        expand "name": rootProject.mod_name
+    }
+}
