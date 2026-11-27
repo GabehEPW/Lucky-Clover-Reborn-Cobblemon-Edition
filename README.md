@@ -80,8 +80,8 @@ The addon generates a configuration file at:
 > **Note**: Make sure `Lucky Clover Reborn` (`1.21.1-1.2.0+`) is published to Maven Local (`./gradlew publishToMavenLocal`) before building this addon.
 
 ```bash
-git clone https://github.com/GabehEPW/Lucky-Clover-Cobblemon.git
-cd Lucky-Clover-Cobblemon
+git clone https://github.com/GabehEPW/Cobblemon-Lucky-Clover.git
+cd Cobblemon-Lucky-Clover
 ./gradlew build
 ```
 
